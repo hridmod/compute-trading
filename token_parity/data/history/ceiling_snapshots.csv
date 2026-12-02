@@ -341,3 +341,9 @@ snapshot_date,basket,gpu,offline_tokens_per_sec,market_usd_per_token,ceiling_usd
 2026-12-01,deepseek_v3_family,B200,207.438,3.8e-07,0.2838,10.7878,38.0153,True
 2026-12-01,deepseek_v3_family,H100 SXM,48.946,3.8e-07,0.067,3.3216,49.6071,True
 2026-12-01,deepseek_v3_family,H200 SXM,69.094,3.8e-07,0.0945,4.2127,44.5691,True
+2026-12-02,llama_3_1_405b_family,B200,207.438,3e-06,2.2403,7.5021,3.3487,True
+2026-12-02,llama_3_1_405b_family,H100 SXM,48.946,3e-06,0.5286,4.6121,8.7248,True
+2026-12-02,llama_3_1_405b_family,H200 SXM,69.094,3e-06,0.7462,4.9388,6.6185,True
+2026-12-02,deepseek_v3_family,B200,207.438,3.8e-07,0.2838,7.5021,26.4368,True
+2026-12-02,deepseek_v3_family,H100 SXM,48.946,3.8e-07,0.067,4.6121,68.8804,True
+2026-12-02,deepseek_v3_family,H200 SXM,69.094,3.8e-07,0.0945,4.9388,52.251,True
