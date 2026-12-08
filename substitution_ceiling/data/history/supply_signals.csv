@@ -179,3 +179,6 @@ snapshot_date,gpu,vastai_n_offers,vastai_dph_median,runpod_stock_status,runpod_l
 2026-12-08,B200,3,9.6903,Low,5.98
 2026-12-08,H100 SXM,8,3.1368,High,2.69
 2026-12-08,H200 SXM,3,4.8048,High,3.59
+2026-12-08,B200,1,11.8854,Low,5.98
+2026-12-08,H100 SXM,7,3.4053,High,2.69
+2026-12-08,H200 SXM,5,4.8675,High,3.59
