@@ -373,3 +373,9 @@ snapshot_date,scenario,gpu,tdp_watts,pue,electricity_usd_per_kwh,floor_usd_per_h
 2026-12-10,most_efficient,B200,1000.0,1.47,0.0612,0.09,9.6628,107.4074,False
 2026-12-10,most_efficient,H100 SXM,700.0,1.47,0.0612,0.063,4.406,69.9645,False
 2026-12-10,most_efficient,H200 SXM,700.0,1.47,0.0612,0.063,4.8166,76.4846,False
+2026-12-11,toughest,B200,1000.0,1.58,0.0899,0.142,9.6354,67.8349,False
+2026-12-11,toughest,H100 SXM,700.0,1.58,0.0899,0.0994,2.6367,26.5183,False
+2026-12-11,toughest,H200 SXM,700.0,1.58,0.0899,0.0994,4.8048,48.3237,False
+2026-12-11,most_efficient,B200,1000.0,1.47,0.0612,0.09,9.6354,107.1028,False
+2026-12-11,most_efficient,H100 SXM,700.0,1.47,0.0612,0.063,2.6367,41.8691,False
+2026-12-11,most_efficient,H200 SXM,700.0,1.47,0.0612,0.063,4.8048,76.2972,False
