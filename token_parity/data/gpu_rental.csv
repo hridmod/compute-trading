@@ -1,4 +1,4 @@
 gpu,n_offers,dph_min,dph_median,dph_max,source,snapshot_date
-B200,3,7.5529,7.6279,9.6354,vastai_api,2026-12-15
-H100 SXM,5,1.7889,2.4022,2.4689,vastai_api,2026-12-15
-H200 SXM,4,4.6732,4.963,7.9018,vastai_api,2026-12-15
+B200,5,7.5021,8.0279,9.6354,vastai_api,2026-12-16
+H100 SXM,8,2.1622,3.4053,4.4407,vastai_api,2026-12-16
+H200 SXM,5,3.5599,4.8706,7.5702,vastai_api,2026-12-16
